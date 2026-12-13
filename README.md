@@ -72,3 +72,12 @@ FR : Mesurer la charge de revue ajoutée par propagation familiale sans revendiq
 EN: Measure family-propagation review workload without claiming statistical effectiveness.
 
 ES: Medir carga de revisión por propagación familiar sin afirmar eficacia estadística.
+
+
+## Mise à jour / Update / Actualización
+
+La courbe de charge indexe une fois les scores par famille et ne recrée pas une copie de chaque document par seuil.
+
+Index family scores once for workload curves rather than copying all documents at every threshold.
+
+Indexar una sola vez las puntuaciones familiares para curvas de carga sin copiar todos los documentos en cada umbral.
